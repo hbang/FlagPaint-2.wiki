@@ -1,6 +1,6 @@
 FlagPaint 2.4 and newer allow themes to pick their own colors for icons, instead of having FlagPaint pick one on its own (which might not work well for all themes).
 
-The interface is really simple – create a plist at the root of your theme called `FlagPaint.plist` (eg, `/Library/Themes/Flirb.theme/FlagPaint.plist`), and in there create a key called `Tints`. This is dictionary of bundle IDs as keys, and either a hexadecimal color as a string, or an array containing integers of red, green, and blue values between 0 and 255.
+The interface is really simple – create a plist at the root of your theme called `FlagPaint.plist` (eg, `/Library/Themes/Flirb.theme/FlagPaint.plist`), and in there create a key called `Tints`. This is a dictionary of bundle IDs as keys, and either a hexadecimal color as a string, or an array containing integers of red, green, and blue values between 0 and 255.
 
 Here is an example:
 
